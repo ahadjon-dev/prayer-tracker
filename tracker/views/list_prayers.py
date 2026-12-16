@@ -7,6 +7,7 @@ from tracker.services.list_prayers import list_prayers
 
 
 class PrayerListSerializer(serializers.Serializer):
+    id = serializers.IntegerField()
     user = serializers.CharField()
     name = serializers.CharField()
     prayed_time = serializers.DateTimeField()
@@ -22,7 +23,6 @@ class PrayerListView(APIView):
         queryset = list_prayers()
         paginator = self.pagination_class()
         paginator.page_size = 50
-        print(queryset)
         paginated_queryset = paginator.paginate_queryset(queryset, request, view=self)
         serializer = PrayerListSerializer(paginated_queryset, many=True)
         return paginator.get_paginated_response(serializer.data)

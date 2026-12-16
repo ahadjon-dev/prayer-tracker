@@ -20,8 +20,8 @@ class UpdatePrayerSerializer(serializers.Serializer):
 
 class PrayerUpdateView(APIView):
     
-    def post(self, request):
+    def put(self, request, pk):
         serializer = UpdatePrayerSerializer(data=request.data)
         serializer.is_valid(raise_exception=True)
-        prayer = update_prayer(serializer.validated_data)
+        prayer = update_prayer(pk, serializer.validated_data)
         return Response({"prayer_id": prayer.id}, status=status.HTTP_201_CREATED)
