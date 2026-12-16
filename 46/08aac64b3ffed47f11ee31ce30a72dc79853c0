@@ -1,0 +1,20 @@
+.env.example
+  h_780173feefb83a 1-4
+.gitignore
+  h_780173feefb83a 4,8-9,12
+prayer_tracker/settings.py
+  h_780173feefb83a 2,4-5,8,10-12,14-19
+README.md
+  h_780173feefb83a 1-38
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "4608aac64b3ffed47f11ee31ce30a72dc79853c0",
+  "prompts": {},
+  "humans": {
+    "h_780173feefb83a": {
+      "author": "ahadjon-dev <ahadjon@datatruck.io>"
+    }
+  }
+}
