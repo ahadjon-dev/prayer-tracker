@@ -1,9 +1,12 @@
 __pycache__/
 *.py[cod]
 db.sqlite3
+db.sqlite3-*
 /media/
 /staticfiles/
 .env
+.env.*
+!.env.example
 .venv/
 venv/
 .DS_Store
