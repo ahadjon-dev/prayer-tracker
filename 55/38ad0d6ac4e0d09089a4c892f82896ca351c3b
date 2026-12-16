@@ -1,0 +1,18 @@
+tracker/admin.py
+  h_780173feefb83a 8-13,21,23,30
+tracker/migrations/0002_prayer_settings_and_windows.py
+  h_780173feefb83a 1-60
+tracker/models.py
+  h_780173feefb83a 16-17,29,41,47-56,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5538ad0d6ac4e0d09089a4c892f82896ca351c3b",
+  "prompts": {},
+  "humans": {
+    "h_780173feefb83a": {
+      "author": "ahadjon-dev <ahadjon@datatruck.io>"
+    }
+  }
+}
