@@ -1,8 +1,7 @@
 [project]
 name = "prayer-tracker"
 version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
 requires-python = ">=3.13"
-dependencies = [
-    "django>=6.1.4",
-    "djangorestframework>=3.18.3",
-]
+dependencies = []
