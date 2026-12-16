@@ -1,0 +1,16 @@
+tracker/services/update_prayer.py
+  h_780173feefb83a 1-19
+tracker/views/update_prayer.py
+  h_780173feefb83a 1-27
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "74e41f26e47a4d9f7e57da2fc77cca9bcb626b08",
+  "prompts": {},
+  "humans": {
+    "h_780173feefb83a": {
+      "author": "ahadjon-dev <ahadjon@datatruck.io>"
+    }
+  }
+}
