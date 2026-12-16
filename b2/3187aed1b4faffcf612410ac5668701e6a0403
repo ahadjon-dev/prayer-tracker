@@ -1,0 +1,14 @@
+prayer_tracker/settings.py
+  h_780173feefb83a 9,13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b23187aed1b4faffcf612410ac5668701e6a0403",
+  "prompts": {},
+  "humans": {
+    "h_780173feefb83a": {
+      "author": "ahadjon-dev <ahadjon@datatruck.io>"
+    }
+  }
+}
