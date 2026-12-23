@@ -1,0 +1,22 @@
+FRONTEND.md
+  h_780173feefb83a 1-129
+tracker/admin.py
+  h_780173feefb83a 8-13,21,23,30
+tracker/migrations/0001_initial.py
+  h_780173feefb83a 1,39,56,69
+tracker/migrations/0002_alter_backlog_count_prayer_prayer_end_after_start_and_more.py
+  h_780173feefb83a 1-26
+tracker/models.py
+  h_780173feefb83a 19,28,46-55,63
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bbb32f1caf6ebab01df79d455f504df40f315791",
+  "prompts": {},
+  "humans": {
+    "h_780173feefb83a": {
+      "author": "ahadjon-dev <ahadjon@datatruck.io>"
+    }
+  }
+}
